@@ -1,0 +1,28 @@
+.about{
+    background-color: rgb(26,188,156);
+}
+.about .w-110 {
+    width: 560px;
+}
+.about .contact .icon::before{
+    content: '';
+    width: 77px;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+    right: 40px;
+    top: 7px;
+}
+.about .contact .icon::after{
+   content: '';
+    width: 77px;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+   left: 40px;
+   top: 7px;
+}
+.about .contact .icon{
+    width: fit-content;
+    
+}

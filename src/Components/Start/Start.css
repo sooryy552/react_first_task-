@@ -1,0 +1,24 @@
+.home{
+    background-color: rgb(26,188,156);
+}
+.home .contact div::before{
+    content: '';
+    width: 77px;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+}
+.home .contact div::after{
+    content: '';
+    width: 77px;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+}
+.icon{
+    width: fit-content;
+}
+.home .contact div{
+    width: 200px;
+    margin: auto;
+}

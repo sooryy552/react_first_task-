@@ -1,0 +1,51 @@
+.contact h2{
+    color: rgb(44,62,80);
+}
+.contact .icon::before{
+   content: '';
+    width: 77px;
+    height: 4px;
+    background-color: rgb(44,62,80) ;
+    position: absolute;
+   right: -5px;
+   top: 7px;
+}
+
+.contact .icon::after{
+   content: '';
+    width: 77px;
+    height: 4px;
+    background-color: rgb(44,62,80) ;
+    position: absolute;
+    left:-5px ;
+    top: 7px;
+}
+.icon{
+    width: fit-content;
+}
+.contact .icon i{
+    color: rgb(44,62,80) ;
+}
+.contact .icon{
+    width: 200px;
+    margin: auto;
+}
+button{
+    background-color:rgb(26,188,156) ;
+    color: white; 
+    border:0;
+    border-radius: 10px !important;
+    width: 130px;
+    position: absolute;
+    left: 29% ;
+}
+input.form-control:focus {
+    outline:0;
+  border-bottom:1px solid rgb(222, 222, 222);
+    box-shadow:none ;
+}
+ input.form-control{ 
+    border: 0;
+    outline: 0 ;
+    border-bottom:1px solid rgb(222, 222, 222);
+}
